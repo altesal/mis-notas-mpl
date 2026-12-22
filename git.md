@@ -80,3 +80,15 @@ $ git push --set-upstream origin master
 $ git log -1 --format="%h %an <%ae>"
 8924177 MPL <email-usuario@gmail.com>
 ```
+
+### Consulta del historial de commits y archivos modificados desde fecha dada 
+```` 
+git log --all --since="2026-10-28" --date=iso --name-status --pretty=format:"COMMIT: %H | FECHA: %ad | AUTOR: %an | MENSAJE: %s" -- Front\SPFx > C:\Temp\historial_completo.txt
+````
+
+### Consulta de ramas Git locales y remotas, ordenadas por fecha del último commit 
+```` 
+git for-each-ref --sort=-committerdate --format="%(committerdate:iso8601) | %(refname:short) | %(objectname:short) | %(subject)" refs/heads refs/remotes > C:\Temp\ramas.txt
+````
+
+``
